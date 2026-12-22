@@ -25,6 +25,10 @@ jobs:
             image: "fedora:latest"
           - name: "Fedora Rawhide"
             image: "fedora:rawhide"
+          # Fedora ELN closely resembles RHEL 11; used for early RHEL-11
+          # validation until a CentOS Stream 11 container is published.
+          - name: "Fedora ELN"
+            image: "quay.io/fedora/eln"
 
     runs-on: ubuntu-latest
     container:
